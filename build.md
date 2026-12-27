@@ -1,5 +1,6 @@
-YouTube: v21.35.448
-YT Music: v9.35.54
+YouTube: v21.40.166
+YT Music: v9.40.51
+Reddit v2026.40.0
 
 Patches: MorpheApp/patches v2.9.0-dev.1.mpp
 
